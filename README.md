@@ -5,7 +5,7 @@ GoCart is a modern, fully responsive Full Stack Multi-Vendor E-Commerce Platform
 
 ## 🌐 Live Demo
 
-🔗 Website: https://demo.com
+🔗 Website: https://multi-vendor-ecommerce-store-two.vercel.app
 <br/><br/>
 
 ## 📸 Screenshots
