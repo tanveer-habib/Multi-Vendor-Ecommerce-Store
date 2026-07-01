@@ -5,7 +5,7 @@ GoCart is a modern, fully responsive Full Stack Multi-Vendor E-Commerce Platform
 
 ## 🌐 Live Demo
 
-🔗 Website: https://ecommerce-store-rose-chi.vercel.app
+🔗 Website: https://demo.com
 <br/><br/>
 
 ## 📸 Screenshots
@@ -178,7 +178,7 @@ The website is fully responsive and optimized for:
 ### Clone the repository
 
 ```bash
-git clone https://github.com/tanveer-habib/Ecommerce-Store.git
+git clone https://github.com/tanveer-habib/Multi-Vendor-Ecommerce-Store.git
 ```
 
 ### Navigate into the project
@@ -202,7 +202,6 @@ Create a .env file in project root directory and add:
 - OPENAI_MODEL=
 - STRIPE_SECRET_KEY=
 - STRIPE_WEBHOOK_SECRET=
-- ADMIN_EMAIL=
 - IMAGEKIT_PUBLIC_KEY=
 - IMAGEKIT_PRIVATE_KEY=
 - IMAGEKIT_URL_ENDPOINT=
@@ -213,6 +212,9 @@ Create a .env file in project root directory and add:
 - DIRECT_URL=
 - INNGEST_EVENT_KEY=
 - INNGEST_SIGNING_KEY=
+- NEXT_PUBLIC_ADMIN_NAME=
+- NEXT_PUBLIC_ADMIN_EMAIL=
+- NEXT_PUBLIC_ADMIN_PASSWORD=
   <br/><br/>
 
 ---
